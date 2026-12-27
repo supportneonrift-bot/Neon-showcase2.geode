@@ -1,0 +1,19 @@
+{
+  "geode": "4.0.0",
+  "gd": {
+    "win": "2.2074",
+    "android": "2.2074",
+    "mac": "2.2074",
+    "ios": "2.2074"
+  },
+  "id": "dani.neon-showcase",
+  "name": "Neon Showcase",
+  "version": "v1.0.0",
+  "developer": "Dani",
+  "description": "Showcase con .gdr2: record, play, import/export, selector y speedhack x0.01 a x16.",
+  "resources": {
+    "sprites": [
+      "resources/*.png"
+    ]
+  }
+}
