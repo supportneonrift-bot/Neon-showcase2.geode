@@ -103,9 +103,8 @@ class $modify(NeonPauseLayer, PauseLayer) {
         auto win = CCDirector::get()->getWinSize();
         auto menu = CCMenu::create(); menu->setPosition({0,0}); this->addChild(menu, 100);
         // Icono neon: usa sprite del juego para no depender de un PNG externo
-        auto spr = CCSprite::createWithSpriteFrameName("GJ_playBtn2_001.png");
-        if (!spr) spr = CCSprite::createWithSpriteFrameName("GJ_optionsBtn_001.png");
-        spr->setScale(0.55f); spr->setColor({0, 255, 255});
+        auto spr = CCSprite::create("neon-icon.png"_spr);
+spr->setScale(40.f / spr->getContentSize().width);
         auto btn = CCMenuItemSpriteExtra::create(spr, this, menu_selector(NeonPauseLayer::onNeon));
         btn->setID("neon-showcase-button"_spr);
         btn->setPosition({win.width - 35.f, win.height - 35.f}); // esquina superior derecha de la pausa
