@@ -118,7 +118,7 @@ class $modify(NeonGameLayer, GJBaseGameLayer) {
 // ---------- Frame counter + PLAYBACK + guardar al morir/completar ----------
 class $modify(NeonPlayLayer, PlayLayer) {
     bool init(GJGameLevel* level, bool dontCreateObjects) {
-        if (!PlayLayer::init(level, useReplay, dontCreateObjects)) return false;
+        if (!PlayLayer::init(level, dontCreateObjects)) return false;
         neon().levelName = level ? std::string(level->m_levelName) : "level";
         return true;
     }
